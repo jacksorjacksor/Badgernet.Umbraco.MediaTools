@@ -2,7 +2,7 @@
     "$schema": "../umbraco-package-schema.json",
     "name": "Badgernet.Umbraco.MediaTools",
     "id": "Badgernet.Umbraco.MediaTools",
-    "version": "17.0.1",
+    "version": "18.0.1-rfj.1",
     "allowTelemetry": true,
     "extensions": [
         {
